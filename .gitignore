@@ -1,0 +1,11 @@
+﻿.venv/
+MLops/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+.DS_Store
